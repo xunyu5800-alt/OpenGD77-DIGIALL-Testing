@@ -1,6 +1,6 @@
 # OpenGD77-DIGIALL — Public firmware testing
 
-**当前正在基于RadioFoundry进行开发，欢迎测试RadioFoundry版本：https://github.com/xunyuw/RadioFoundry**
+**当前全部功能已经并入RadioFoundry分支，欢迎测试RadioFoundry版本：[https://github.com/xunyuw/RadioFoundry](https://github.com/xunyuw/RadioFoundry/releases)**
 
 **[rc.20：修复 DM-1701 显存越界写入](https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/tag/v1.2.0-rc.20)**。为矩形绘制增加屏幕边界裁剪，修复 128 像素高的中文输入面板写出 DM-1701 120 像素显存的问题。菜单首尾短按卡死尚未在真机复现，未确认与该越界同因。本版保留 rc.19 的六机型 C4FM DN 收发、PTT 保护、双守和频偏设置。[发布说明](docs/releases/v1.2.0-rc.20.md) · [安装说明](docs/MULTI_MODEL_TESTING.zh-CN.md)
 
