@@ -130,10 +130,34 @@ class PagesTests(unittest.TestCase):
                 if url.startswith(host + '/'):
                     return (output / (url[len(host)+1:] or 'index.html')).read_bytes()
             self.fail('unexpected URL: ' + url)
-        with patch.object(site, 'get', side_effect=fetch):
-            with self.assertRaisesRegex(ValueError, 'live catalog: ' + site.CUSTOM_SITE):
+        with patch.object(site, 'get', side_effect=fetch), patch.object(site.time, 'sleep') as sleep:
+            with self.assertRaisesRegex(ValueError, 'Production verification failed at .*: SHA-256 mismatch: live catalog'):
                 site.verify(output)
         self.assertIn(site.SITE + '/site-assets/catalog.json', requests)
+        self.assertEqual(requests.count(site.CUSTOM_SITE + '/site-assets/catalog.json'), 12)
+        self.assertEqual(sleep.call_count, 11)
+
+    def test_verify_waits_for_entry_and_download_after_receipt_is_current(self):
+        receipt = self.build()
+        output = self.root / 'output'
+        catalog = next(path for path in receipt['entry_assets'] if path.endswith('.json'))
+        package = receipt['packages'][-1]['path']
+        responses = {}
+
+        def fetch(url):
+            self.assertNotIn('?', url)
+            host, _, path = url.removeprefix('https://').partition('/')
+            if 'https://' + host == site.CUSTOM_SITE and path in (catalog, package):
+                responses[path] = responses.get(path, 0) + 1
+                if responses[path] == 1:
+                    # An early Pages edge may return the HTML fallback for a new path.
+                    return (output / 'index.html').read_bytes()
+            return (output / (path or 'index.html')).read_bytes()
+
+        with patch.object(site, 'get', side_effect=fetch), patch.object(site.time, 'sleep') as sleep:
+            site.verify(output)
+        self.assertEqual(responses, {catalog: 3, package: 2})
+        self.assertEqual(sleep.call_count, 2)
 
     def test_corrupt_upstream_never_creates_output(self):
         self.network[self.upstream['url']] += b'corrupt'

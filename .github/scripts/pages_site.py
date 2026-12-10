@@ -264,31 +264,38 @@ def project():
     print('Verified existing Pages project and production branch')
 
 
+def verify_site(site, expected):
+    actual = json.loads(get(site + '/deployment-version.json'))
+    require(actual == expected, 'Production has not switched to the expected deployment')
+    checked(get(site + '/site-assets/catalog.json'), expected['catalog_sha256'], 'live catalog')
+    html = get(site + '/').decode('utf8')
+    for path, digest in expected['entry_assets'].items():
+        checked(get(site + '/' + path), digest, 'live entry asset: ' + path)
+        if path.endswith(('.js', '.css')):
+            require(path in html, 'Live page still references old entry assets: ' + path)
+    for package in expected['packages']:
+        path = package['path']
+        data = checked(get(site + '/' + path), package['sha256'], path)
+        require(len(data) == package['bytes'], 'Live package size mismatch: ' + path)
+
+
 def verify(output):
     expected = json.loads((output / 'deployment-version.json').read_bytes())
-    # Test the exact URLs the browser uses, including the proxied custom domain.
-    # Cache-busting verification queries can conceal a stale production cache.
+    # The receipt can appear at the edge before every asset is available.
+    # Retry all checks for that domain at the exact URLs used by the browser.
     for site in (SITE, CUSTOM_SITE):
-        for attempt in range(12):
+        for attempt in range(1, 13):
             try:
-                actual = json.loads(get(site + '/deployment-version.json'))
-            except (OSError, ValueError):
-                actual = None
-            if actual == expected:
-                break
-            if attempt == 11:
-                raise ValueError('Production has not switched to the expected deployment: '+site)
-            time.sleep(5)
-        checked(get(site + '/site-assets/catalog.json'), expected['catalog_sha256'], 'live catalog: '+site)
-        html = get(site+'/').decode('utf8')
-        for path, digest in expected['entry_assets'].items():
-            checked(get(site+'/'+path), digest, 'live entry asset: '+path)
-            if path.endswith(('.js','.css')):
-                require(path in html, 'Live page still references old entry assets: '+site)
-        for package in expected['packages']:
-            data = checked(get(site + '/' + package['path']), package['sha256'], package['path'])
-            require(len(data) == package['bytes'], 'Live package size mismatch')
-        print('Verified plain production URLs and all package bytes: '+site+' '+expected['tag'])
+                verify_site(site, expected)
+            except (OSError, ValueError) as error:
+                if attempt == 12:
+                    raise ValueError(f'Production verification failed at {site}: {error}') from error
+                print(f'Production verification attempt {attempt}/12 at {site}: {error}; retrying in 5s',
+                      flush=True)
+                time.sleep(5)
+                continue
+            print(f"Verified plain production URLs and all package bytes: {site} {expected['tag']}")
+            break
 
 
 if __name__ == '__main__':
