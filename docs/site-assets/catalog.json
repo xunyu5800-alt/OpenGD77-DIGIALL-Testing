@@ -1,29 +1,29 @@
 {
-  "tag": "v1.2.0-rc.26",
+  "tag": "v1.2.0-rc.27",
   "packages": [
     {
       "model": "TYT MD-UV380／390 5W＋GPS",
       "origin": "DIGIALL",
-      "version": "v1.2.0-rc.26",
-      "filename": "DIGIALL_v1.2.0-rc.26_TYT_MD-UV380-390_5W_GPS.zip",
-      "sha256": "3d8c455df36f9fbf5930c3d269e4ec8d6e220c316a2dd6b3d5db532eff437614",
-      "url": "https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/download/v1.2.0-rc.26/DIGIALL_v1.2.0-rc.26_TYT_MD-UV380-390_5W_GPS.zip",
+      "version": "v1.2.0-rc.27",
+      "filename": "DIGIALL_v1.2.0-rc.27_TYT_MD-UV380-390_5W_GPS.zip",
+      "sha256": "5bfe8899760c7559e29a3f47a2ea2b0edcb3d5cba75602587e6a36d7421dabca",
+      "url": "https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/download/v1.2.0-rc.27/DIGIALL_v1.2.0-rc.27_TYT_MD-UV380-390_5W_GPS.zip",
       "board": "TYT_MD-UV380-390_5W_GPS",
       "platform": "STM32",
       "stages": [
         {
-          "filename": "01_font_TYT_MD-UV380-390_5W_GPS_v1.2.0-rc.26.bin",
+          "filename": "01_font_TYT_MD-UV380-390_5W_GPS_v1.2.0-rc.27.bin",
           "sha256": "774a711a31971b911b63c1dcf61617b8c4bf6a2b46cf3af9149a1039b118133a",
           "bytes": 980128
         },
         {
-          "filename": "02_pinyin_TYT_MD-UV380-390_5W_GPS_v1.2.0-rc.26.bin",
+          "filename": "02_pinyin_TYT_MD-UV380-390_5W_GPS_v1.2.0-rc.27.bin",
           "sha256": "44a3adb8fc50e32ec8028b18385e28668f505238f9ec391b95ee2562030952bd",
           "bytes": 792480
         },
         {
-          "filename": "03_main_TYT_MD-UV380-390_5W_GPS_v1.2.0-rc.26.bin",
-          "sha256": "5c19160f602e145ef4b17219ded46e1576cac9b5798c4c42a383ddcb01410f02",
+          "filename": "03_main_TYT_MD-UV380-390_5W_GPS_v1.2.0-rc.27.bin",
+          "sha256": "18df2b0782fe76f99000aa98c31e374f42f834e2e12072ed0e5c5046ea355125",
           "bytes": 939464
         }
       ],
@@ -32,26 +32,26 @@
     {
       "model": "TYT MD-UV380／390 Plus 10W PD8",
       "origin": "DIGIALL",
-      "version": "v1.2.0-rc.26",
-      "filename": "DIGIALL_v1.2.0-rc.26_TYT_MD-UV380-390_PLUS_10W_PD8.zip",
-      "sha256": "58f52fa27b84b36d4b5440f2f0fa4dfc102904cab399595b8cb63cc7f66711b3",
-      "url": "https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/download/v1.2.0-rc.26/DIGIALL_v1.2.0-rc.26_TYT_MD-UV380-390_PLUS_10W_PD8.zip",
+      "version": "v1.2.0-rc.27",
+      "filename": "DIGIALL_v1.2.0-rc.27_TYT_MD-UV380-390_PLUS_10W_PD8.zip",
+      "sha256": "6f31757aad494ba8d831e14de515e6c9f99030638c995859f46c9c8bf29d7962",
+      "url": "https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/download/v1.2.0-rc.27/DIGIALL_v1.2.0-rc.27_TYT_MD-UV380-390_PLUS_10W_PD8.zip",
       "board": "TYT_MD-UV380-390_PLUS_10W_PD8",
       "platform": "STM32",
       "stages": [
         {
-          "filename": "01_font_TYT_MD-UV380-390_PLUS_10W_PD8_v1.2.0-rc.26.bin",
+          "filename": "01_font_TYT_MD-UV380-390_PLUS_10W_PD8_v1.2.0-rc.27.bin",
           "sha256": "6bc467e258281c57abe6c4011f1590b414dc7485f6737b450421d06b0a6cacb3",
           "bytes": 980128
         },
         {
-          "filename": "02_pinyin_TYT_MD-UV380-390_PLUS_10W_PD8_v1.2.0-rc.26.bin",
+          "filename": "02_pinyin_TYT_MD-UV380-390_PLUS_10W_PD8_v1.2.0-rc.27.bin",
           "sha256": "8c43b244dba2d68bbdec2b795b4d0c2f59923ee5b1dbd0aedbd2aee54fce2697",
           "bytes": 792480
         },
         {
-          "filename": "03_main_TYT_MD-UV380-390_PLUS_10W_PD8_v1.2.0-rc.26.bin",
-          "sha256": "1eb28cf0c5aaf3a0061e41d8bde96194b50ad578c83f4c05029946b62333d96c",
+          "filename": "03_main_TYT_MD-UV380-390_PLUS_10W_PD8_v1.2.0-rc.27.bin",
+          "sha256": "be3c538757b840275181a745e7457108c6954d486d62d56b0547242374c2b571",
           "bytes": 939424
         }
       ],
@@ -60,26 +60,26 @@
     {
       "model": "TYT MD-UV380／390 Plus 10W PC6",
       "origin": "DIGIALL",
-      "version": "v1.2.0-rc.26",
-      "filename": "DIGIALL_v1.2.0-rc.26_TYT_MD-UV380-390_PLUS_10W_PC6.zip",
-      "sha256": "3e48e84e5d66443460c5ef4480175a12dd32ddb5b4bafb277c035b827c893b03",
-      "url": "https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/download/v1.2.0-rc.26/DIGIALL_v1.2.0-rc.26_TYT_MD-UV380-390_PLUS_10W_PC6.zip",
+      "version": "v1.2.0-rc.27",
+      "filename": "DIGIALL_v1.2.0-rc.27_TYT_MD-UV380-390_PLUS_10W_PC6.zip",
+      "sha256": "a68788a8412d9883f3d8ff3e5ac239342e85f4d8d8d6de084397cc5894398828",
+      "url": "https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/download/v1.2.0-rc.27/DIGIALL_v1.2.0-rc.27_TYT_MD-UV380-390_PLUS_10W_PC6.zip",
       "board": "TYT_MD-UV380-390_PLUS_10W_PC6",
       "platform": "STM32",
       "stages": [
         {
-          "filename": "01_font_TYT_MD-UV380-390_PLUS_10W_PC6_v1.2.0-rc.26.bin",
+          "filename": "01_font_TYT_MD-UV380-390_PLUS_10W_PC6_v1.2.0-rc.27.bin",
           "sha256": "9e5d71b5d4f2a110f0c42beaf929a35084156c50bfb3a8d6009825692b60468f",
           "bytes": 980128
         },
         {
-          "filename": "02_pinyin_TYT_MD-UV380-390_PLUS_10W_PC6_v1.2.0-rc.26.bin",
+          "filename": "02_pinyin_TYT_MD-UV380-390_PLUS_10W_PC6_v1.2.0-rc.27.bin",
           "sha256": "58813bbb939d188d163c0cc69889b2eae3782f0d2923ce65c736ede643b80e54",
           "bytes": 792480
         },
         {
-          "filename": "03_main_TYT_MD-UV380-390_PLUS_10W_PC6_v1.2.0-rc.26.bin",
-          "sha256": "fc7997972f46123bdcab2eec8fdd324d60624b391d907d0d98363e93f6dafb26",
+          "filename": "03_main_TYT_MD-UV380-390_PLUS_10W_PC6_v1.2.0-rc.27.bin",
+          "sha256": "0e67459cad867626ae3e8348e692d624f7de54fc786b8775c49cfa2c63d93bc0",
           "bytes": 939432
         }
       ],
@@ -88,26 +88,26 @@
     {
       "model": "Retevis RT-3S compatible board",
       "origin": "DIGIALL",
-      "version": "v1.2.0-rc.26",
-      "filename": "DIGIALL_v1.2.0-rc.26_RETEVIS_RT-3S.zip",
-      "sha256": "866146fa7e64f4e3dbf6dab532f2db15516f9a06fc99ad9e606c48cd71bba774",
-      "url": "https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/download/v1.2.0-rc.26/DIGIALL_v1.2.0-rc.26_RETEVIS_RT-3S.zip",
+      "version": "v1.2.0-rc.27",
+      "filename": "DIGIALL_v1.2.0-rc.27_RETEVIS_RT-3S.zip",
+      "sha256": "424a9a2008672c2ba9e76806b032337e49d184ef786bc393db7727c6f9d030ce",
+      "url": "https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/download/v1.2.0-rc.27/DIGIALL_v1.2.0-rc.27_RETEVIS_RT-3S.zip",
       "board": "RETEVIS_RT-3S",
       "platform": "STM32",
       "stages": [
         {
-          "filename": "01_font_RETEVIS_RT-3S_v1.2.0-rc.26.bin",
+          "filename": "01_font_RETEVIS_RT-3S_v1.2.0-rc.27.bin",
           "sha256": "774a711a31971b911b63c1dcf61617b8c4bf6a2b46cf3af9149a1039b118133a",
           "bytes": 980128
         },
         {
-          "filename": "02_pinyin_RETEVIS_RT-3S_v1.2.0-rc.26.bin",
+          "filename": "02_pinyin_RETEVIS_RT-3S_v1.2.0-rc.27.bin",
           "sha256": "44a3adb8fc50e32ec8028b18385e28668f505238f9ec391b95ee2562030952bd",
           "bytes": 792480
         },
         {
-          "filename": "03_main_RETEVIS_RT-3S_v1.2.0-rc.26.bin",
-          "sha256": "d79af0ed6bb6121ecd40716040b5526ff8d11cf59d175ac320cb4c027aa3fcdc",
+          "filename": "03_main_RETEVIS_RT-3S_v1.2.0-rc.27.bin",
+          "sha256": "7157027f394e05461aa8cd6ee7ab5f15c9cd72cd64f4eaeb5f6a41eb932ca8d5",
           "bytes": 939464
         }
       ],
@@ -116,26 +116,26 @@
     {
       "model": "Baofeng DM-1701 STM32F405",
       "origin": "DIGIALL",
-      "version": "v1.2.0-rc.26",
-      "filename": "DIGIALL_v1.2.0-rc.26_BAOFENG_DM-1701.zip",
-      "sha256": "7363478a1947de446842824e4cd4b6cd4df75245dd6dbd1df908cd826e15bf37",
-      "url": "https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/download/v1.2.0-rc.26/DIGIALL_v1.2.0-rc.26_BAOFENG_DM-1701.zip",
+      "version": "v1.2.0-rc.27",
+      "filename": "DIGIALL_v1.2.0-rc.27_BAOFENG_DM-1701.zip",
+      "sha256": "4a06e674d3e4d6130d5b35b6ae16f220442fb44731b17d8313d5740bb7c02396",
+      "url": "https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/download/v1.2.0-rc.27/DIGIALL_v1.2.0-rc.27_BAOFENG_DM-1701.zip",
       "board": "BAOFENG_DM-1701",
       "platform": "STM32",
       "stages": [
         {
-          "filename": "01_font_BAOFENG_DM-1701_v1.2.0-rc.26.bin",
+          "filename": "01_font_BAOFENG_DM-1701_v1.2.0-rc.27.bin",
           "sha256": "9568acca0fe5a04488a4400eda0a8741701ebf29ec66ea16fa3a3ada2722730c",
           "bytes": 980128
         },
         {
-          "filename": "02_pinyin_BAOFENG_DM-1701_v1.2.0-rc.26.bin",
+          "filename": "02_pinyin_BAOFENG_DM-1701_v1.2.0-rc.27.bin",
           "sha256": "bebc67d01303662fcb1ccee338209d185276a1e6d334fba7891af244386baeaa",
           "bytes": 792480
         },
         {
-          "filename": "03_main_BAOFENG_DM-1701_v1.2.0-rc.26.bin",
-          "sha256": "72be213c47c2584b98e62a28ed5bee35daac719210366af39c25a8e33b4d884e",
+          "filename": "03_main_BAOFENG_DM-1701_v1.2.0-rc.27.bin",
+          "sha256": "41d0ffb84cdc438cca49959da30921ef50127c564e402be36ca556e91d0c9d6c",
           "bytes": 939416
         }
       ],
@@ -144,26 +144,26 @@
     {
       "model": "Retevis RT-84",
       "origin": "DIGIALL",
-      "version": "v1.2.0-rc.26",
-      "filename": "DIGIALL_v1.2.0-rc.26_RETEVIS_RT-84.zip",
-      "sha256": "c0111fe8708104f8e8a26f021e5747de271b24f6be0bff956b3c4e69bf0afe49",
-      "url": "https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/download/v1.2.0-rc.26/DIGIALL_v1.2.0-rc.26_RETEVIS_RT-84.zip",
+      "version": "v1.2.0-rc.27",
+      "filename": "DIGIALL_v1.2.0-rc.27_RETEVIS_RT-84.zip",
+      "sha256": "8e3051f56acde7d4504c9a1e6ee976fba00b56041a14b1231f34ea73858a6177",
+      "url": "https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/download/v1.2.0-rc.27/DIGIALL_v1.2.0-rc.27_RETEVIS_RT-84.zip",
       "board": "RETEVIS_RT-84",
       "platform": "STM32",
       "stages": [
         {
-          "filename": "01_font_RETEVIS_RT-84_v1.2.0-rc.26.bin",
+          "filename": "01_font_RETEVIS_RT-84_v1.2.0-rc.27.bin",
           "sha256": "1e38b036d5e0a0bfe1eaba387ab269adab064c6c0158079544e5d0cf427f9255",
           "bytes": 980128
         },
         {
-          "filename": "02_pinyin_RETEVIS_RT-84_v1.2.0-rc.26.bin",
+          "filename": "02_pinyin_RETEVIS_RT-84_v1.2.0-rc.27.bin",
           "sha256": "b42c4a9538e5ee26cdeb2895ceef00a5966ac099ab894eeb99e1e804cd2596eb",
           "bytes": 792480
         },
         {
-          "filename": "03_main_RETEVIS_RT-84_v1.2.0-rc.26.bin",
-          "sha256": "7a47e8aaf608c3120fad0ef58b4b8e971971e57ae5291005203932ad10a30fd9",
+          "filename": "03_main_RETEVIS_RT-84_v1.2.0-rc.27.bin",
+          "sha256": "08ae2b1f6c9eed080d6288fed4ad7ec09e0261481cb878828c632e2635a3a4de",
           "bytes": 939416
         }
       ],
