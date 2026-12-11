@@ -2,16 +2,16 @@
 
 > **不能直接刷 ZIP。完整安装需先解压，使用桌面 OpenGD77 CPS 按 01_font → 02_pinyin → 03_main 分别刷写三次，每次重新进入 DFU。01/02 写入后正常开机，等待 COMPLETE - VERIFIED 和背光熄灭再关机，最后必须刷 03_main。若误刷 ZIP 后循环重启，重新进入 DFU 完成这三步。**
 
-**rc.25 更新 / Updated controls**：新包保留 rc.16 六种 DIGIALL 板型。双守短红键选择 A/B，实体 PTT 在选中侧发射，按住 SK1 查看详情，SK2+* 循环协议。This replaces rc.15's SK1=A / PTT=B mapping. See [双守操作](DUAL_WATCH.zh-CN.md) and [瀑布图操作](WATERFALL.zh-CN.md). Eleven unchanged upstream reference packages remain available from the rc.16 release.
+**rc.26 更新 / Updated controls**：新包保留 rc.16 六种 DIGIALL 板型。双守短红键选择 A/B，实体 PTT 在选中侧发射，按住 SK1 查看详情，SK2+* 循环协议。This replaces rc.15's SK1=A / PTT=B mapping. See [双守操作](DUAL_WATCH.zh-CN.md) and [瀑布图操作](WATERFALL.zh-CN.md). Eleven unchanged upstream reference packages remain available from the rc.16 release.
 
-DM-1701 用机身 **SK3＋#** 切换名称拼音，其他机型用 **SK2＋#**。参见 [rc.25 真机复测步骤](releases/v1.2.0-rc.25.md)。
+rc.26 修复联系人名称行的红键退格，并在 DM-1701 模拟 FM 收发时暂停背光 PWM。 DM-1701 用机身 **SK3＋#** 切换名称拼音，其他机型用 **SK2＋#**。参见 [rc.26 真机复测步骤](releases/v1.2.0-rc.26.md)。
 
 
-[公测下载 v1.2.0-rc.25](https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/tag/v1.2.0-rc.25) · [浏览器选包与校验](https://digiall.iot-c.com/#install) · [机型验收表](TEST_MATRIX.md) · [反馈](https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/issues/new?template=firmware-test.yml)
+[公测下载 v1.2.0-rc.26](https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/releases/tag/v1.2.0-rc.26) · [浏览器选包与校验](https://digiall.iot-c.com/#install) · [机型验收表](TEST_MATRIX.md) · [反馈](https://github.com/xunyu5800-alt/OpenGD77-DIGIALL-Testing/issues/new?template=firmware-test.yml)
 
 先看机背，再按同一行选包。每个机型单独提供 ZIP，总包也包含所有机型的独立 ZIP。不要按外壳相似、名称相近或接头相同选包。
 
-## DIGIALL rc.25 公测包
+## DIGIALL rc.26 公测包
 
 | 机身型号或实际板型 | ZIP 名称后缀 | 功能与测试重点 |
 | --- | --- | --- |
